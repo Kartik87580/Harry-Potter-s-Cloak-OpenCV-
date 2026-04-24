@@ -22,7 +22,7 @@ Make sure you have **Python 3.7+** installed and install the required libraries:
 ```bash
 pip install opencv-python numpy
 ````
-
+```
 ---
 
 ## 📂 Project Structure
